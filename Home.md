@@ -8,6 +8,10 @@
 
 `git commit`
 
+`git remote add origin "Clone URL"`
+
+`git push -u origin master`
+
 ### Clone Project
 
 `git remote add origin "Clone URL"`
