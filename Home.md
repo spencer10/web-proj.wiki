@@ -2,13 +2,15 @@
 
 ### Initiate Git
 
+echo "# travis_oaks" >> README.md
+
 `git init`
 
-`git add .`
+`git add README.md`
 
-`git commit`
+`git commit -m "first commit"`
 
-`git remote add origin "Clone URL"`
+`git remote add origin https://github.com/spencer10/travis_oaks.git`
 
 `git push -u origin master`
 
