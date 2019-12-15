@@ -1,5 +1,13 @@
 # Travis Oaks Project
 
+### Initiate Git
+
+`git init`
+
+`git add .`
+
+`git commit`
+
 ### Clone Project
 
 `git remote add origin "Clone URL"`
