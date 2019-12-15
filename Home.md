@@ -1,9 +1,17 @@
 # Travis Oaks Project
 
-## Push Changes
+### Clone Project
 
-git add .
+`git remote add origin "Clone URL"`
 
-git commit -am "Commit notes"
+### Pull Changes
 
-git push origin master
+`git pull remote origin master`
+
+### Push Changes
+
+`git add .`
+
+`git commit -am "Commit notes"`
+
+`git push origin master`
